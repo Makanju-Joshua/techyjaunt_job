@@ -1,0 +1,77 @@
+/* ELEMENT SELECTOR */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f7fb;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ID SELECTOR */
+#main-header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* CLASS SELECTOR */
+.tagline {
+    font-size: 18px;
+    font-style: italic;
+}
+
+.profile-section {
+    background: white;
+    width: 70%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #cccccc;
+}
+
+/* Styling images */
+.profile-img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 0 auto 20px auto;
+    border: 4px solid #003366;
+}
+
+.section-title {
+    color: #003366;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.bio {
+    text-align: center;
+    font-size: 16px;
+    color: #333333;
+}
+
+/* LINKS SECTION */
+.links ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.links ul li {
+    margin: 10px 0;
+}
+
+/* Link styling + hover effect */
+.links a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #003366;
+    font-weight: bold;
+}
+
+.links a:hover {
+    color: #ff6600;   /* Link color changes on hover */
+}
